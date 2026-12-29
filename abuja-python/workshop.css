@@ -20,3 +20,13 @@ article p:last-child{margin-bottom:0}
 footer{background:var(--night)}.content section{scroll-margin-top:90px}
 @media(max-width:900px){.facts{grid-template-columns:1fr 1fr}.pair,.report .grid{grid-template-columns:1fr}.content section{padding:32px 0}.hero h1{font-size:clamp(42px,10vw,64px)}.facts{gap:14px;font-size:14px}.content li{font-size:14px;grid-template-columns:110px 1fr}}
 @media(max-width:450px){.facts{grid-template-columns:1fr;gap:6px}.hero h1{font-size:12vw}.hero .actions{gap:14px}}
+
+.hero,.content{--py-blue:#306998;--py-gold:#ffd43b}
+.hero .hero-spark{color:var(--py-gold)}
+.hero .signal{background:var(--py-gold);box-shadow:0 0 0 4px #ffd43b22}
+.hero .caption-index{background:var(--py-blue);color:white}
+.hero .caption-index b{color:var(--py-gold)}
+#mentors article:before{content:"";display:block;width:48px;height:5px;background:var(--py-gold);border-radius:4px;margin-bottom:18px}
+#mentors article:first-child:before{background:#5a9fd4}
+#agenda li strong{border-left:3px solid var(--py-blue);padding-left:9px}
+#agenda li:nth-child(even) strong{border-color:var(--py-gold)}
