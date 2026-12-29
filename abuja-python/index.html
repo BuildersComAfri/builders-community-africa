@@ -1,26 +1,50 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Python for Business Automation | Builders Community Africa</title>
-<link rel="stylesheet" href="styles.css"></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap"><a href="../"><strong>Builders Community Africa</strong></a><nav aria-label="Workshop">
-<a href="index.html">Workshop</a><a href="index.html#agenda">Agenda</a>
-<a href="code-of-conduct.html">Code of Conduct</a><a href="code-of-conduct.html#report">Report a concern</a></nav></div></header>
-
-<main class="wrap" id="main" tabindex="-1"><div class="hero"><div><div class="tag">Free beginner workshop · Abuja, Nigeria</div>
-<h1>Python for Business Automation</h1><p>Which customers owe money, and what needs restocking? Write your first Python reports for Kora Kitchen Supplies, a fictional Nigerian shop.</p></div>
-<dl><dt>Workshop date</dt><dd>Saturday 15 May 2027</dd><dt>Workshop hours · funding pending</dt><dd>09:00–17:00 WAT</dd>
-<dt>60 learner places planned</dt><dd>Registration not yet open</dd></dl></div>
-<section class="report" id="report" aria-labelledby="report-title"><h2 id="report-title">Report a concern privately</h2>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#011f14">
+  <title>Python for Business Automation | BCA</title><link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="preload" href="../assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../site.css?v=9">
+  <script src="../site.js" defer></script>
+<link rel="stylesheet" href="workshop.css?v=2"></head>
+<body>
+  <svg hidden xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow-ne" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="arrow-r" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-mic" viewBox="0 0 24 24"><path d="M12 16a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v6a4 4 0 0 0 4 4zM5 10v2a7 7 0 0 0 14 0v-2m-7 9v3m-3 0h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="icon-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M14.1 2h3.2c.2 2 1.4 3.6 3.7 4v3.2c-1.5-.1-2.7-.6-3.7-1.3v7.7a6.1 6.1 0 1 1-6-6.1c.3 0 .6 0 .9.1v3.3a3 3 0 1 0 1.9 2.8z"/></symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.1L5.7 22H2.6l7.3-8.4L2.2 2h6.4l4.5 6.7L18.9 2Zm-1.1 18h1.7L7.6 3.9H5.8L17.8 20Z"/></symbol>
+    <symbol id="icon-in" viewBox="0 0 24 24"><path fill="currentColor" d="M5.1 3.1a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2zM3.3 9h3.6v12H3.3zm6.1 0h3.5v1.6h.1a4 4 0 0 1 3.5-1.9c3.7 0 4.3 2.1 4.3 5.1V21h-3.7v-6.4c0-1.5-.1-2.7-1.9-2.7s-2.1 1.3-2.1 2.6V21H9.4z"/></symbol>
+    <symbol id="icon-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 7.4a2.7 2.7 0 0 0-1.9-1.9C17.9 5 12 5 12 5s-5.9 0-7.6.5a2.7 2.7 0 0 0-1.9 1.9A28 28 0 0 0 2 12a28 28 0 0 0 .5 4.6 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.6.5 7.6.5s5.9 0 7.6-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.5-4.6ZM10 15.2V8.8l5.6 3.2z"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../" aria-label="Builders Community Africa home">
+        <img src="../assets/bca-mark.webp" width="38" height="46" alt="">
+        <span>Builders Community <span>Africa</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+      <nav id="site-nav" aria-label="Workshop"><a href="./">Workshop</a><a href="./#mentors">Mentors</a><a href="./#agenda">Agenda</a><a href="code-of-conduct.html">Code of Conduct</a><a class="btn btn-small btn-outline" href="code-of-conduct.html#report">Report a concern</a></nav>
+    </div>
+  </header>
+  <main id="main"><section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow"><span class="signal"></span> Free beginner workshop · Abuja</p><h1>Python for<br><em>Business<br>Automation</em></h1><p class="lede">Turn a shop’s orders into invoices and stock reports. Build your first Python tool in six hours, even if you’ve never coded before.</p><div class="actions"><a class="btn btn-lime" href="#agenda">Explore the agenda ↓</a><a class="btn btn-quiet" href="#mentors">Meet the team ↘</a></div></div><div class="hero-art">
+          <div class="hero-picture"><img src="../assets/building-together.webp" width="1120" height="658" fetchpriority="high" alt="Five people working on a project together with a laptop, notes, and sketches"></div>
+          <div class="hero-caption"><span class="caption-index">BCA <b>01</b></span><span>ABUJA, NIGERIA<br>15 MAY 2027</span></div>
+          <svg viewBox="0 0 72 72" class="hero-spark" aria-hidden="true"><path d="M36 2v68M2 36h68M12 12l48 48m0-48L12 60" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+      <div class="wrap facts"><b>Saturday, 15 May 2027</b><b>09:00–17:00 WAT</b><b>60 places planned</b><span>Subject to funding · Registration not yet open</span></div></section>
+<div class="wrap content"><section id="mentors"><p class="eyebrow">Workshop team</p><h2>Facilitator &amp; <em>mentors</em></h2><div class="pair"><article id="lead"><small>Lead facilitator</small><h3>Python instruction</h3><p>Our lead will demonstrate each step, from opening a CSV file to testing the finished reports. Profile to follow once confirmed.</p></article><article><small>Supporting mentors</small><h3>Small-group support</h3><p>We plan to pair each group of ten learners with a mentor to help read errors, check calculations and explain their results. Mentor names will follow as they confirm.</p></article></div><p>Organised by Anakhe Ajayi, Ecosystem Lead at Builders Community Africa.</p></section>
+<div class="pair"><section><h2>What you’ll make</h2><p>Work with sample orders from Kora Kitchen Supplies, a fictional Nigerian shop. Read a CSV file, set aside errors and total valid orders. Write an invoice summary for each customer and a stock report that flags low supplies. Check both with Python tests. No coding experience is needed.</p><p><a href="https://github.com/BuildersComAfri/python-business-automation-abuja">Open the workshop exercises on GitHub</a> or ask for a local copy.</p></section><section><h2>Before you travel</h2><p>The event depends on funding. StackAndHustle in Abuja is under consideration. No venue is booked. No sponsor is confirmed. Please wait for venue, step-free access, arrival and registration details before making plans. There is no sign-up or waiting list here.</p></section></div><section id="agenda"><h2>Six hours of Python practice</h2><p>All times are West Africa Time (UTC+1). Welcome, lunch and breaks are separate.</p><ol><li><strong>09:00–09:20</strong><span>Welcome and device check</span></li><li><strong>09:20–10:20</strong><span>Run a first Python script</span></li><li><strong>10:20–10:30</strong><span>Break</span></li><li><strong>10:30–11:30</strong><span>Read the orders CSV</span></li><li><strong>11:30–11:40</strong><span>Break</span></li><li><strong>11:40–12:40</strong><span>Validate orders and total sales</span></li><li><strong>12:40–13:40</strong><span>Lunch</span></li><li><strong>13:40–14:40</strong><span>Write an invoice summary</span></li><li><strong>14:40–14:50</strong><span>Break</span></li><li><strong>14:50–15:50</strong><span>Report remaining stock</span></li><li><strong>15:50–16:00</strong><span>Break</span></li><li><strong>16:00–17:00</strong><span>Test and explain the project</span></li></ol></section><section><h2>Access and equipment</h2><p>Bring a laptop with Python 3.10 or later if you can. We plan offline copies, printed steps and shared-device turns. When registration opens, tell us privately if you need a device partner or another adjustment. We will check options before confirming a place. Devices are not guaranteed.</p><p>We welcome first-time learners and plan outreach to women’s groups. Our recruitment goal is 40% women.</p></section><section class="report" id="report" aria-labelledby="report-title"><h2 id="report-title">Report a concern privately</h2>
 <p>Email either officer directly. You do not need to copy both. If your concern involves Anakhe, contact Abimiku directly.</p>
 <div class="grid"><div><h3>Anakhe Ajayi</h3>Primary reporting officer<br><a href="mailto:bcaconduct@gmail.com">bcaconduct@gmail.com</a></div>
 <div><h3>Abimiku Binta</h3>Alternate officer · BCA Community Manager<br><a href="mailto:abimikubeenta@gmail.com">abimikubeenta@gmail.com</a></div></div>
-<p>Abimiku is available before, during and immediately after the workshop. She will handle reports confidentially and impartially.</p><p><a href="code-of-conduct.html">Read the Code of Conduct and response process</a></p></section>
-<div class="grid"><section><h2>What you’ll make</h2><p>Read a CSV file, set aside errors and total valid orders. Write an invoice summary for each customer and a stock report that flags low supplies. Check both with Python tests. No coding experience is needed.</p><p><a href="https://github.com/BuildersComAfri/python-business-automation-abuja">Open the workshop exercises on GitHub</a> or ask for a local copy.</p></section>
-<section><h2>Before you travel</h2><p>The event depends on funding. StackAndHustle in Abuja is under consideration. No venue is booked. No sponsor is confirmed. Please wait for venue, step-free access, arrival and registration details before making plans. There is no sign-up or waiting list here.</p></section></div>
-<section id="agenda"><h2>Six hours of Python practice</h2><p>All times are West Africa Time (UTC+1). Welcome, lunch and breaks are separate.</p><ol><li><strong>09:00–09:20</strong><span>Welcome and device check</span></li><li><strong>09:20–10:20</strong><span>Run a first Python script</span></li><li><strong>10:20–10:30</strong><span>Break</span></li><li><strong>10:30–11:30</strong><span>Read the orders CSV</span></li><li><strong>11:30–11:40</strong><span>Break</span></li><li><strong>11:40–12:40</strong><span>Validate orders and total sales</span></li><li><strong>12:40–13:40</strong><span>Lunch</span></li><li><strong>13:40–14:40</strong><span>Write an invoice summary</span></li><li><strong>14:40–14:50</strong><span>Break</span></li><li><strong>14:50–15:50</strong><span>Report remaining stock</span></li><li><strong>15:50–16:00</strong><span>Break</span></li><li><strong>16:00–17:00</strong><span>Test and explain the project</span></li></ol></section>
-<div class="grid"><section><h2>Access and equipment</h2><p>Bring a laptop with Python 3.10 or later if you can. We plan offline copies, printed steps and shared-device turns. When registration opens, tell us privately if you need a device partner or another adjustment. We will check options before confirming a place. Devices are not guaranteed.</p><p>We welcome first-time learners and plan outreach to women’s groups. Our recruitment goal is 40% women.</p></section>
-<section><h2>Volunteer team</h2><p>Anakhe Ajayi, BCA Ecosystem Lead, is organising the workshop. A lead facilitator will demonstrate each step. Six mentors are planned to support groups of ten. We will introduce the team here as mentors confirm their participation.</p><p>Access volunteers would help with seating, shared devices and offline files. Ask about roles through the general contact below. The exercises are available now. More materials will follow after review.</p></section></div></main>
-<footer><div class="wrap"><strong>General questions only</strong> · <a href="mailto:builderscommunityafrica@gmail.com">builderscommunityafrica@gmail.com</a>
+<p>Abimiku is available before, during and immediately after the workshop. She will handle reports confidentially and impartially.</p><p><a href="code-of-conduct.html">Read the Code of Conduct and response process</a></p></section></div></main><footer><div class="wrap"><strong>General questions only</strong> · <a href="mailto:builderscommunityafrica@gmail.com">builderscommunityafrica@gmail.com</a>
 <p>This public address is unsuitable for private incident reports. See the <a href="code-of-conduct.html#report">private reporting process</a>.</p>
 <p>Builders Community Africa (BCA) is an initiative of CodingPlayGround Technologies, a Nigerian private limited company.</p></div></footer></body></html>
