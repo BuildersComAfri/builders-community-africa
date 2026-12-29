@@ -1,0 +1,22 @@
+.hero h1{font-size:clamp(48px,6vw,90px);letter-spacing:-.065em}
+.facts,.pair,.report .grid{display:grid;gap:24px;grid-template-columns:1fr 1fr}
+.facts{grid-template-columns:repeat(3,auto) 1fr;align-items:center;border-block:1px solid var(--border);padding:24px 0;margin-top:44px}
+.facts span,small,.content a,footer a{color:var(--lime)}
+.content section,footer{padding:48px 0;border-top:1px solid var(--border)}
+.content h2,.policy h1{font-size:clamp(32px,4.4vw,62px);line-height:1.08;letter-spacing:-.055em;margin:0 0 22px}
+.content p,footer p,.report .grid{color:var(--muted);max-width:70ch;margin:14px 0;line-height:1.7}
+.content h3{font-size:clamp(22px,2vw,30px);margin:10px 0;letter-spacing:-.035em;color:var(--text);line-height:1.2}
+.content a,footer a{text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+article,.report .grid>div{background:var(--panel);border:1px solid var(--border);border-radius:22px;padding:clamp(18px,3vw,34px)}
+small,.tag{font-size:12px;text-transform:uppercase;letter-spacing:.13em;color:var(--lime);font-weight:800}
+article p:last-child{margin-bottom:0}
+.content .eyebrow{color:var(--lime)}
+.content ol{padding:0;list-style:none}
+.content li{display:grid;grid-template-columns:minmax(128px,25%) 1fr;padding:15px 0;border-bottom:1px solid var(--border)}
+.content li strong{color:var(--lime);font-variant-numeric:tabular-nums}
+.content li:nth-child(odd):not(:first-child){color:var(--muted);font-size:.9rem}
+.policy{max-width:900px;padding-top:60px}.policy h1{margin:24px 0 48px}.policy h2,.report h2,.pair h2{font-size:clamp(28px,3vw,40px)}
+.report .grid{max-width:none}.report .grid>div,.pair>*{min-width:0}
+footer{background:var(--night)}.content section{scroll-margin-top:90px}
+@media(max-width:900px){.facts{grid-template-columns:1fr 1fr}.pair,.report .grid{grid-template-columns:1fr}.content section{padding:32px 0}.hero h1{font-size:clamp(42px,10vw,64px)}.facts{gap:14px;font-size:14px}.content li{font-size:14px;grid-template-columns:110px 1fr}}
+@media(max-width:450px){.facts{grid-template-columns:1fr;gap:6px}.hero h1{font-size:12vw}.hero .actions{gap:14px}}
